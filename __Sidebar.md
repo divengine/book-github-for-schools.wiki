@@ -1,4 +1,4 @@
-# 📚 Wiki Navigation
+# 📚 GitHub for Schools
 
 ## Part I: Foundations
 
